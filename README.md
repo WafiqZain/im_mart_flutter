@@ -1,6 +1,6 @@
-# im_mart_admin_1
+# im_mart
 
-A new Flutter project.
+ My first Flutter project where the aim is to provide students of Kolej Profesional MARA (KPM) Indera Mahkota a centralized marketplace system, to aid them in completing required entrepreneurship subjects (ETR and CSR) and to ease personal selling experiences within the campus.
 
 ## Getting Started
 
