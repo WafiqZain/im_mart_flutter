@@ -43,3 +43,19 @@ app.*.map.json
 /android/app/debug
 /android/app/profile
 /android/app/release
+
+# Supabase local configuration
+.env
+
+# Environment variables and credentials
+.env*
+!.env.example
+
+# Node.js dependencies
+node_modules/
+
+# Database exports containing potentially sensitive records
+data.sql
+
+# Supabase temporary files
+supabase/.temp/

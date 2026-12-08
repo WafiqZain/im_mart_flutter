@@ -1,10 +1,10 @@
 import 'package:flutter/material.dart';
 import 'package:im_mart_new/theme/app_theme.dart';
 
-class ProductDetailPage extends StatelessWidget {
+class LegacyProductDetailPage extends StatelessWidget {
   final Map<String, dynamic> product;
 
-  const ProductDetailPage({
+  const LegacyProductDetailPage({
     super.key,
     required this.product,
   });

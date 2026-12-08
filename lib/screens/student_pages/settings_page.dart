@@ -1,5 +1,6 @@
 import 'package:flutter/material.dart';
 import 'package:im_mart_new/theme/app_theme.dart';
+import 'package:im_mart_new/screens/student_pages/edit_profile_page.dart';
 
 class SettingsPage extends StatelessWidget {
   const SettingsPage({super.key});
@@ -33,6 +34,23 @@ class SettingsPage extends StatelessWidget {
             Card(
               child: Column(
                 children: [
+                  ListTile(
+                    leading: Icon(
+                      Icons.manage_accounts_outlined,
+                      color: AppTheme.secondarySageGreen,
+                    ),
+                    title: const Text('Edit Profile'),
+                    trailing: const Icon(Icons.arrow_forward_ios, size: 16),
+                    onTap: () {
+                      Navigator.push(
+                        context,
+                        MaterialPageRoute(
+                          builder: (_) => const EditProfilePage(),
+                        ),
+                      );
+                    },
+                  ),
+                  const Divider(height: 1),
                   ListTile(
                     leading: Icon(
                       Icons.notifications_outlined,

@@ -5,6 +5,11 @@ class AppTheme {
   static const Color secondarySageGreen = Color(0xFF7A8B7B); // Sage Green
   static const Color accentSoftOrange = Color(0xFFE07A5F); // Soft Orange
 
+  static const Color adminPrimary = Color(0xFF2C3E50);
+  static const Color adminSecondary = Color(0xFF34495E);
+  static const Color adminBackground = Color(0xFFF5F6FA);
+
+
   static ThemeData lightTheme = ThemeData(
     primaryColor: secondarySageGreen,
     scaffoldBackgroundColor: primaryBackground,
